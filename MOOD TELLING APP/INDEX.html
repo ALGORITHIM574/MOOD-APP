@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MoodSphere</title>
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- GSAP -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+
+    <!-- CHART JS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="background-glow"></div>
+    <div class="particles"></div>
+
+    <nav>
+      <div class="logo">MoodSphere</div>
+
+      <button class="nav-btn">Emotional Dashboard</button>
+    </nav>
+
+    <section class="hero">
+      <div class="left-side">
+        <p class="small-title">AI Emotional Intelligence</p>
+
+        <h1>
+          Understand<br />
+          Your Emotions
+        </h1>
+
+        <p class="description">
+          A cinematic emotional analysis experience powered by intelligent mood
+          detection and immersive animations.
+        </p>
+
+        <div class="input-box">
+          <textarea
+            id="moodInput"
+            placeholder="Tell me how you feel today..."
+          ></textarea>
+
+          <button id="analyzeBtn">Analyze Emotion</button>
+        </div>
+      </div>
+
+      <div class="right-side">
+        <div class="orb"></div>
+
+        <div class="status-card">
+          <p>System Status</p>
+          <h3>Emotion Scanner Active</h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="analysis-section">
+      <div class="terminal" id="terminal">> Awaiting emotional input...</div>
+
+      <div class="result-card">
+        <div class="result-top">
+          <h2 id="moodTitle">Neutral</h2>
+          <span id="confidence">72% Match</span>
+        </div>
+
+        <div class="emotion-grid">
+          <div class="emotion-box">
+            <p>Calmness</p>
+            <h3 id="calmness">80%</h3>
+          </div>
+
+          <div class="emotion-box">
+            <p>Stress</p>
+            <h3 id="stress">10%</h3>
+          </div>
+
+          <div class="emotion-box">
+            <p>Focus</p>
+            <h3 id="focus">65%</h3>
+          </div>
+
+          <div class="emotion-box">
+            <p>Energy</p>
+            <h3 id="energy">40%</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chart-section">
+      <h2>Weekly Emotional Journey</h2>
+
+      <div class="chart-container">
+        <canvas id="moodChart"></canvas>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
